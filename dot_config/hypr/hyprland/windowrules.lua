@@ -20,7 +20,31 @@ hl.window_rule({
     animation = "popin 100%"
 })
 
--- TODO: Migrate Zen Browser PiP on corner config
+hl.window_rule({
+    name = "zen-pip",
+    enabled = true,
+    match = {
+        class = "^zen$",
+        title = "^Picture-in-Picture$",
+    },
+    float = true,
+    no_initial_focus = false,
+    move = { "monitor_w-431", "monitor_h-245" },
+    size = "426 240",
+    pin = true,
+    animation = "slide right",
+})
+
+-- zen-bin (Zen Browser) reports the Wayland class "zen"
+hl.window_rule({
+    name = "Zen - Float Little Zen",
+    enabled = true,
+    match = {
+        class = "^zen$",
+        title = "^(.* - )?Little Zen$",
+    },
+    float = true,
+})
 
 hl.window_rule({
     name = "Muse Dash",
