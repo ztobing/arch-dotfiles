@@ -57,14 +57,12 @@ enabled = true
 
 [lockscreen]
 blur_intensity = 0.19999999552965164
-monitors = [ "eDP-1" ]
 transition = [ "zoom" ]
 transition_duration = 500
 
 [notification]
 background_opacity = 0.9999999776482582
 max_visible = 3
-monitors = [ "eDP-1" ]
 newest_on_edge = true
 offset_x = 6
 offset_y = 6
