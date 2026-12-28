@@ -2,7 +2,7 @@
 -- Programs
 TERMINAL = "kitty"
 FILE_MANAGER = "nautilus"
-MENU = "rofi -show drun"
+MENU = "noctalia msg panel-toggle launcher"
 
 -- Cursor (Environment Variables)
 hl.env("XCURSOR_THEME", "macOS")

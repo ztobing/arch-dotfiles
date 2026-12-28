@@ -1,2 +1,2 @@
-killall -9 waybar hyprpaper hypridle
-waybar & hyprpaper & hypridle &
+killall -9 noctalia hypridle
+noctalia & hypridle &

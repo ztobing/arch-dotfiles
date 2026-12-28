@@ -88,7 +88,7 @@ hl.layer_rule({
 
 hl.layer_rule({
     name  = "quickshell",
-    match = { namespace = "gtk4-layer-shell" },
+    match = { namespace = "quickshell" },
     blur = true,
     ignore_alpha = 0,
 })

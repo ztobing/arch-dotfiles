@@ -7,9 +7,10 @@ hl.bind(mainMod .. " + W", hl.dsp.window.close())
 hl.bind(mainMod .. " + Q", hl.dsp.window.kill())
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(MENU))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(FILE_MANAGER))
-hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" })) 
-hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))       -- Lua executes background commands automatically
-hl.bind("ALT + TAB", hl.dsp.exec_cmd("rofi -show window"))
+hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
+hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("noctalia msg session lock"))
+hl.bind("ALT + TAB", hl.dsp.exec_cmd("noctalia msg window-switcher hold"))
+hl.bind("ALT + SHIFT + TAB", hl.dsp.exec_cmd("noctalia msg window-switcher hold reverse"))
 
 -- Window Focus
 hl.bind(mainMod .. " + left", hl.dsp.focus({ direction = "l" }))
@@ -36,7 +37,7 @@ hl.bind(mainMod .. " + SHIFT + 0", hl.dsp.window.move({ workspace = "10" }))
 hl.bind(hyper .. " + A", hl.dsp.focus({ workspace = "e-1" }))
 hl.bind(hyper .. " + S", hl.dsp.focus({ workspace = "e+1" }))
 
--- Scratchpad (Special Workspace) 
+-- Scratchpad (Special Workspace)
 hl.bind(mainMod .. " + S", hl.dsp.workspace.toggle_special("magic"))
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
 
