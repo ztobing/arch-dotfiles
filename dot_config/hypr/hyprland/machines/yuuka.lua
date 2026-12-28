@@ -56,4 +56,5 @@ end
 --== Startup Apps
 hl.on("hyprland.start", function ()
     hl.exec_cmd("flatpak run com.github.wwmm.easyeffects --gapplication-service")
+    hl.exec_cmd("flatpak run dev.vencord.Vesktop --start-minimized")
 end)
