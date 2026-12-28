@@ -1,0 +1,8 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LuaLS/vscode-lua/master/setting/schema.json",
+  "runtime.version": "Lua 5.4",
+  "workspace.library": ["/usr/share/hypr/stubs"],
+  "workspace.checkThirdParty": false,
+  "diagnostics.globals": ["hl", "TERMINAL", "FILE_MANAGER", "MENU"],
+  "diagnostics.disable": ["lowercase-global"]
+}
