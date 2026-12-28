@@ -89,6 +89,7 @@ position = "bottom_center"
 avatar_path = "/home/zef/.config/profile.jpg"
 corner_radius_scale = 0.4000000059604645
 font_family = "JetBrainsMono NF"
+polkit_agent = true
 popup_shadows = false
 show_close_buttons = false
 
