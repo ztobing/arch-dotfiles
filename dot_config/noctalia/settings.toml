@@ -14,6 +14,9 @@ order = [ "default" ]
     start = [ "launcher", "workspaces", "active_window" ]
     widget_spacing = 12
 
+[audio]
+sound_theme = "fruit"
+
 [brightness]
 enable_ddcutil = true
 

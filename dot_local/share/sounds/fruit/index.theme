@@ -1,0 +1,7 @@
+[Sound Theme]
+Name=Fruit
+Directories=stereo
+Inherits=freedesktop
+
+[stereo]
+OutputProfile=stereo
