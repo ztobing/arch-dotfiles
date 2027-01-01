@@ -35,6 +35,7 @@ hl.config({
     },
 
     misc = {
+        bell_sound = "/home/zef/.local/share/sounds/fruit/stereo/bell.oga",
         force_default_wallpaper = false,
         disable_hyprland_logo = true,
         animate_mouse_windowdragging = true, -- TODO: check the effect
